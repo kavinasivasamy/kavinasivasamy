@@ -1,7 +1,8 @@
 # Hi there, I'm Kavina 👋
 
 <h2 align="center">
-💻 Aspiring Full Stack Developer | AI Enthusiast | ECE Student
+💻 Aspiring Full Stack Developer | AI Enthusiast | ECE Student</h2>
+<h2  align="center">🎓Pursuing B.E   Electronics and Communication Engineering at V.S.B. Engineering College, Karur (Batch 2024–2028)
 </h2>
 
 <p align="center">
