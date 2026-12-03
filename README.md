@@ -45,7 +45,13 @@
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=kavinasivasamy&theme=tokyonight&no-frame=true&row=1&column=6" />
 </p>
-## 🌐 Connect With Me
+## 🏆 GitHub Achievements
+
+- ⭐ Building and maintaining GitHub repositories
+- 💻 Consistently improving coding skills
+- 🚀 Developing real-world projects
+- 🤝 Exploring open-source collaboration
+ 🌐 Connect With Me
 
 - 💼 LinkedIn: www.linkedin.com/in/kavina-sivasamy-9b7280379
 - 🌍 Portfolio:https://drive.google.com/file/d/1yjFKxq5LIqfEu8jTB7jrHSBV8kzg8rjk/view?usp=drive_link
