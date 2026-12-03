@@ -41,18 +41,16 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=kavinasivasamy&theme=tokyonight" width="70%" />
 </p>
 
-## 🏆 GitHub Trophies
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=kavinasivasamy&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
-## 🏆 GitHub Achievements
-
-- ⭐ Building and maintaining GitHub repositories
-- 💻 Consistently improving coding skills
-- 🚀 Developing real-world projects
-- 🤝 Exploring open-source collaboration
  🌐 Connect With Me
+ <p align="center">
+  <a href="https://linkedin.com/in/kavina-sivasamy-9b7280379">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://leetcode.com/u/kavinasivasamy/">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode" />
+  </a>
+</p>
 
 - 💼 LinkedIn: www.linkedin.com/in/kavina-sivasamy-9b7280379
 - 🌍 Portfolio:https://drive.google.com/file/d/1yjFKxq5LIqfEu8jTB7jrHSBV8kzg8rjk/view?usp=drive_link
